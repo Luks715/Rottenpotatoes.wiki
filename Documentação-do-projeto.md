@@ -14,9 +14,11 @@ Após uma breve explicação sobre como funciona um SGBD (Sistema Gerenciador de
 
 <br> Dando uma rápida olhada no site "https://guides.rubyonrails.org/index.html", podemos ver que a classe ActiveRecord "facilitates the creation and use of business objects whose data requires persistent storage to a database", ou seja, é usada para criar modelos. Porém, essa classe também nos permite criar validações para o estado de um modelo antes de ele ser inserido na base de dados, por exemplo:
 
-<br>class Movie < ApplicationRecord
-<br>      validates :title, presence: true
-<br>end
+```
+class Movie < ApplicationRecord
+      validates :title, presence: true
+end
+```
 
 <br> Essa é uma implementação válida do model Movie, porém, por motivos de plágio, preferi manter a implementação do livro e utilizar ActiveRecord::Base.
 
