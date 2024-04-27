@@ -1,3 +1,10 @@
+<h2>Testando o código</h2>
+Primeiramente, talvez você tenha percebido que o aluno Arthur Diehl aparece como colaborador nesse repositório, e isso se deve principalmente ao fato de que não consegui instalar nem o Ruby e nem o Rails em meu sistema operacional Windows, para isso, precisei baixar o WSL (Windows Subsistem Linux) em meu computador e aí então baixar o Ruby e o Rails.
+
+<br>Infelizmente, o WSL não contém interface gráfica e, sem aplicativos externos, não consegue rodar nenhum navegador, parte essencial para realizar testes e debugs do projeto, dado que ele é uma aplicação web. Então pedi ajuda ao Arthur para debugar o código e procurar por erros para que eu pudesse arrumar, por exemplo, era possível editar os campos id, created_at, updated_at na primeira versão da view New, um problema que eu não teria sido capaz de identificar por conta própria.
+
+<br> Agora que isso está esclarecido, seguiremos com a documentação do projeto
+
 <h2>Capítulo 4.1: Introdução</h2>
 
 Este mini-projeto, baseado no site Rotten Tomatoes, é uma aplicação web desenvolvida em Ruby on Rails que permite os usuários visualizarem, criarem e deletarem filmes em um Banco de Dados. Para isso, foi implementada a arquitetura MVC, sigla para Models, Views e Controller, que são os principais componentes do projeto. Models são abstrações de uma entidade que interagem com uma tabela relacional, views são formas de visualizar um model, e controllers fazem a comunicação entre views e models a partir de métodos CRUD (Create, Read, Update, Destroy), que possuem rotas RESTful associadas a cada um dos métodos. 
@@ -32,8 +39,3 @@ Ainda não entendo como o controller sabe diferenciar uma chamada de método Des
 
 <h2>Capítulo 4.6: Forms</h2>
 Embora a leitura deste capítulo não estivesse inclusa nas diretrizes desse projeto, achei melhor dar uma leitura rápida e utilizar essa função na View do método New/Create. Cuja implementação, similar à da view Show, envolve iterar sobre as colunas do model Movie. Dessa vez, para dar nome aos labels e inputs do formulário que devem ser preenchidos com as informações necessárias para criar um filme.
-
-<h2>Testando o código</h2>
-Talvez você tenha percebido que o aluno Arthur Diehl aparece como colaborador nesse repositório, e isso se deve principalmente ao fato de que não consegui instalar nem o Ruby e nem o Rails em meu sistema operacional Windows, para isso, precisei baixar o WSL (Windows Subsistem Linux) em meu computador e aí então baixar o Ruby e o Rails.
-
-<br>Infelizmente, o WSL não contém interface gráfica e, sem aplicativos externos, não consegue rodar nenhum navegador, parte essencial para realizar testes e debugs do projeto, dado que ele é uma aplicação web. Então pedi ajuda ao Arthur para debugar o código e procurar por erros para que eu pudesse arrumar, por exemplo, era possível editar os campos id, created_at, updated_at na primeira versão da view New, um problema que eu não teria sido capaz de identificar por conta própria.
