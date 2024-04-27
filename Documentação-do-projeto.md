@@ -55,12 +55,11 @@ movie_path(m)     |   /movies/1      |   GET /movies/:id show
 movie_path(m)     |   /movies/1      |   PUT /movies/:id update
 movie_path(m)     |   /movies/1      |   DELETE /movies/:id destroy
 ```
+<br>Ainda não entendo como o controller sabe diferenciar uma chamada de método Destroy e Update, por exemplo, visto que o método para ambos é movie_path(m).
 
 <br>Similarmente a implementação do modelo Movie, a implementação de MoviesController está incompleta, possuindo apenas a implementação do método Index, responsável por retornar todas as instâncias na tabela, e o método Show, responsável por mostrar apenas uma instância da tabela, utilizando o id como chave. Mas sua herança da classe ApplicationController pode nos oferecer mais informações acerca de sua função. 
 
 <br>Olhando novamente no site Rails Guides podemos ver que "the controller is responsible for making sense of the request and producing the appropriate output. Luckily, Action Controller does most of the groundwork for you and uses smart conventions to make this as straightforward as possible.", ou seja, o controller é responsável por gerenciar as mensagens HTTP geradas pelo usuário, como mostrava a tabela do capítulo 4.3.
-
-Ainda não entendo como o controller sabe diferenciar uma chamada de método Destroy e Update, por exemplo, visto que o método para ambos é movie_path(m).
 
 <br>E por fim, Views, que de forma simplificada (descrita pela extensão do arquivo) são arquivos html embebídos com código ruby, ou seja, um código html que também consegue rodar código ruby através da tag específica para essa funcionalidade (<% %>). São utilizados para mostrar as informações desejadas acerca do modelo em questão.
 
