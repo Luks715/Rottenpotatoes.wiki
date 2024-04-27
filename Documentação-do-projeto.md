@@ -12,7 +12,7 @@ Este mini-projeto, baseado no site Rotten Tomatoes, é uma aplicação web desen
 <h2>Capítulo 4.2: Model movie e migrações</h2>
 Após uma breve explicação sobre como funciona um SGBD (Sistema Gerenciador de Banco de Dados) e uma tabela relacional, o livro nos mostra como definir um model e criar uma migration. O modelo oferecido para movie não contém linhas de código relevantes, porém, nos mostra que a classe Movie herda da classe ActiveRecords. 
 
-<br> Dando uma rápida olhada no site "https://guides.rubyonrails.org/index.html", podemos ver que a classe ActiveRecord "facilitates the creation and use of business objects whose data requires persistent storage to a database", ou seja, é usada para criar modelos. Porém, essa classe também nos permite criar validações para o estado de um modelo antes de ele ser inserido na base de dados, por exemplo:
+<br> Dando uma rápida olhada no site "https://guides.rubyonrails.org/index.html", podemos ver que a classe ActiveRecord "facilitates the creation and use of business objects whose data requires persistent storage to a database", ou seja, é usada para criar modelos e migrations. Porém, essa classe também nos permite criar validações para o estado de um modelo antes de ele ser inserido na base de dados, por exemplo:
 
 ```
 class Movie < ApplicationRecord
@@ -20,14 +20,42 @@ class Movie < ApplicationRecord
 end
 ```
 
-<br> Essa é uma implementação válida do model Movie, porém, por motivos de plágio, preferi manter a implementação do livro e utilizar ActiveRecord::Base.
+<br> (A partir de Rails 5 essa classe se tornou ApplicationRecord)
 
 <br>Migrations, por outro lado, são arquivos que descrevem alterações a serem feitas no esquema do banco de dados, como por exemplo, adicionar ou remover uma coluna. A migração para o modelo Movie oferecida possui as colunas title, rating, description, release_date e t.timestamps, que adiciona colunas para as datas de criação e da última atualização daquela instância de modelo. Decidi adicionar a coluna length para me diferenciar do livro.
+
+```
+class Dbmigration < ActiveRecord::Migration[7.1]
+  def change
+    create_table :movies do |t|
+      t.string 'title'
+      t.string 'rating'
+      t.string 'length'
+      t.text 'description'
+      t.datetime 'release_date'
+      # Add fields that let Rails automatically keep track
+      # of when movies are added or modified:
+      t.timestamps
+    end
+  end
+end
+```
 
 <h2>Capítulo 4.4: Routes, Controllers e Views</h2>
 Após o breve Capítulo 4.3, que nos oferece apenas uma tabela com rotas, seus métodos correspondentes e seus URLs, somos de fato introduzidos ao que são rotas, controllers e views.
 
-<br>Similarmente a implementação do modelo Movie, a implementação de MoviesController está incompleta, possuindo apenas a implementação do método Index, responsável por retornar todas as instâncias na tabela, e o método Show, responsável por mostrar apenas uma instãncia da tabela, utilizando o id como chave. Mas sua herança da classe ApplicationController pode nos oferecer mais informações acerca de sua função. 
+```
+Helper method  |  URI returned | RESTful route and action
+movies_path    /movies GET /movies index
+movies_path /movies POST /movies create
+new_movie_path /movies/new GET /movies/new new
+edit_movie_path(m) /movies/1/edit GET /movies/:id/edit edit
+movie_path(m) /movies/1 GET /movies/:id show
+movie_path(m) /movies/1 PUT /movies/:id update
+movie_path(m) /movies/1 DELETE /movies/:id destroy
+```
+
+<br>Similarmente a implementação do modelo Movie, a implementação de MoviesController está incompleta, possuindo apenas a implementação do método Index, responsável por retornar todas as instâncias na tabela, e o método Show, responsável por mostrar apenas uma instância da tabela, utilizando o id como chave. Mas sua herança da classe ApplicationController pode nos oferecer mais informações acerca de sua função. 
 
 <br>Olhando novamente no site Rails Guides podemos ver que "the controller is responsible for making sense of the request and producing the appropriate output. Luckily, Action Controller does most of the groundwork for you and uses smart conventions to make this as straightforward as possible.", ou seja, o controller é responsável por gerenciar as mensagens HTTP geradas pelo usuário, como mostrava a tabela do capítulo 4.3.
 
