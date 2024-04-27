@@ -15,8 +15,9 @@ end
 
 <br> Essa é uma implementação válida do model Movie, porém, por motivos de plágio, preferi manter a implementação do livro e utilizar ActiveRecord::Base.
 
-<br>Migrations, por outro lado, são arquivos que descrevem alterações a serem feitas no esquema do banco de dados, como por exemplo, adicionar ou remover uma coluna. A migração para o modelo Movie oferecida possui as colunas title, rating, description, release_date e t.timestamps, que adiciona colunas para as datas de criação e da última atualização daquela instância de modelo. Para me diferenciar do livro, decidi adicionar a coluna length.
+<br>Migrations, por outro lado, são arquivos que descrevem alterações a serem feitas no esquema do banco de dados, como por exemplo, adicionar ou remover uma coluna. A migração para o modelo Movie oferecida possui as colunas title, rating, description, release_date e t.timestamps, que adiciona colunas para as datas de criação e da última atualização daquela instância de modelo. Decidi adicionar a coluna length para me diferenciar do livro.
 
 <h2>Capítulo 4.4: Routes, Controllers e Views</h2>
+Após o breve Capítulo 4.3, que nos oferece apenas uma tabela com rotas, seus métodos correspondentes e seus URLs, somos de fato apresentados ao que são rotas, controllers e views.
 
 <h2>Extra: Capítulo 4.6: Forms</h2>
