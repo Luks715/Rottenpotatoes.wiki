@@ -22,7 +22,7 @@ Após o breve Capítulo 4.3, que nos oferece apenas uma tabela com rotas, seus m
 
 <br>Similarmente a implementação do modelo Movie, a implementação de MoviesController está incompleta, possuindo apenas a implementação do método Index, responsável por retornar todas as instâncias na tabela, e o método Show, responsável por mostrar apenas uma instãncia da tabela, utilizando o id como chave. Mas sua herança da classe ApplicationController pode nos oferecer mais informações acerca de sua função. 
 
-<br>Olhando novamente no site Rails Guides podemos ver que "the controller is responsible for making sense of the request and producing the appropriate output. Luckily, Action Controller does most of the groundwork for you and uses smart conventions to make this as straightforward as possible." o controller é responsável por gerenciar as mensagens HTTP geradas pelo usuário, como mostrava a tabela do capítulo 4.3.
+<br>Olhando novamente no site Rails Guides podemos ver que "the controller is responsible for making sense of the request and producing the appropriate output. Luckily, Action Controller does most of the groundwork for you and uses smart conventions to make this as straightforward as possible.", ou seja, o controller é responsável por gerenciar as mensagens HTTP geradas pelo usuário, como mostrava a tabela do capítulo 4.3.
 
 Ainda não entendo como o controller sabe diferenciar uma chamada de método Destroy e Update, por exemplo, visto que o método para ambos é movie_path(m).
 
@@ -31,4 +31,4 @@ Ainda não entendo como o controller sabe diferenciar uma chamada de método Des
 <br>Um exemplo de código Ruby sendo utilizado em conjunto com html pode ser encontrado em minha implementação da View Show. A implementação oferecida pelo livro não leva em consideração a adição de novas colunas, por exemplo, o parâmetro length. Ao invés de simplesmente adicionar um campo novo para mostrar a informação salva na coluna length, decidi criar um código que itera sobre todas as colunas da tabela relacional associada ao model Movie e a partir disso mostrar as informações na tela. tomando cuidado para não mostrar as informações id, created_at e updated_at. Dessa forma a view show não precisa ser atualizada caso uma nova coluna seja adiciona à tabela do model Movie
 
 <h2>Capítulo 4.6: Forms</h2>
-Embora a leitura deste capítulo não estivesse inclusa nas diretrizes desse projeto, achei melhor dar uma leitura rápida e utilizar essa função na View do método New/Create. Cuja implementação envolve iterar sobre a tabela relacional de um modelo e criar uma <div>
+Embora a leitura deste capítulo não estivesse inclusa nas diretrizes desse projeto, achei melhor dar uma leitura rápida e utilizar essa função na View do método New/Create. Cuja implementação, similar à da view Show, envolve iterar sobre as colunas do model Movie. Dessa vez, para dar nome aos campos de texto que devem ser preenchidos com as informações necessárias para criar um filme.
