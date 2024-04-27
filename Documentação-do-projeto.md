@@ -1,4 +1,4 @@
-<h2>Testando o código</h2>
+<h2>Problemas ao testar o código</h2>
 Primeiramente, talvez você tenha percebido que o aluno Arthur Diehl aparece como colaborador nesse repositório, isso se deve ao fato de que tive problemas na hora de iniciar o servidor Rails em meu computador, então pedi ajuda ao Arthur para me ajudar a debugar o código e procurar por erros para que eu pudesse arrumar, por exemplo, era possível editar os campos id, created_at, updated_at na primeira versão da view New, um problema que eu não teria sido capaz de identificar por conta própria.
 
 <br> Agora que isso está esclarecido, seguiremos com a documentação do projeto
