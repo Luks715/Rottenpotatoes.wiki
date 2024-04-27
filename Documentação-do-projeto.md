@@ -1,7 +1,5 @@
 <h2>Testando o código</h2>
-Primeiramente, talvez você tenha percebido que o aluno Arthur Diehl aparece como colaborador nesse repositório, e isso se deve principalmente ao fato de que não consegui instalar nem o Ruby e nem o Rails em meu sistema operacional Windows, para isso, precisei baixar o WSL (Windows Subsistem Linux) em meu computador e aí então baixar o Ruby e o Rails.
-
-<br>Infelizmente, o WSL não contém interface gráfica e, sem aplicativos externos, não consegue rodar nenhum navegador, parte essencial para realizar testes e debugs do projeto, dado que ele é uma aplicação web. Então pedi ajuda ao Arthur para debugar o código e procurar por erros para que eu pudesse arrumar, por exemplo, era possível editar os campos id, created_at, updated_at na primeira versão da view New, um problema que eu não teria sido capaz de identificar por conta própria.
+Primeiramente, talvez você tenha percebido que o aluno Arthur Diehl aparece como colaborador nesse repositório, isso se deve ao fato de que tive problemas na hora de iniciar o servidor Rails em meu computador, então pedi ajuda ao Arthur para me ajudar a debugar o código e procurar por erros para que eu pudesse arrumar, por exemplo, era possível editar os campos id, created_at, updated_at na primeira versão da view New, um problema que eu não teria sido capaz de identificar por conta própria.
 
 <br> Agora que isso está esclarecido, seguiremos com a documentação do projeto
 
